@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32"
+    href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Blog Preview Card</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background-color: hsl(47, 88%, 63%);
+      font-family: Arial, sans-serif;
+      padding: 24px;
+    }
+    .card {
+      width: 384px;
+      max-width: 100%;
+      padding: 24px;
+      background-color: white;
+      border: 1px solid black;
+      border-radius: 20px;
+      box-shadow: 8px 8px 0 black;
+    }
+    .headimg img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .learn {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 4px 12px;
+      background-color: hsl(47, 88%, 63%);
+      color: black;
+      font-size: 14px;
+      font-weight: 800;
+      border-radius: 4px;
+    }
+    .date {
+      margin-top: 12px;
+      font-size: 14px;
+      color: black;
+    }
+    .html {
+      margin-top: 12px;
+      font-size: 24px;
+      font-weight: 800;
+      color: black;
+    }
+    .description {
+      margin-top: 12px;
+      font-size: 16px;
+      line-height: 1.5;
+      color: hsl(0, 0%, 42%);
+    }
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .author img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+    }
+    .author p {
+      font-size: 14px;
+      font-weight: 800;
+      color: black;
+    }
+    .attribution {
+      margin-top: 30px;
+      font-size: 11px;
+      text-align: center;
+    }
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+    @media (max-width: 375px) {
+
+      .card {
+        padding: 20px;
+      }
+
+      .html {
+        font-size: 20px;
+      }
+
+      .description {
+        font-size: 14px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <article class="card">
+
+      <div class="headimg">
+        <img
+          src="./assets/images/illustration-article.svg"
+          alt="Abstract illustration"
+        >
+      </div>
+
+      <div class="learn">
+        Learning
+      </div>
+
+      <p class="date">
+        Published 21 Dec 2023
+      </p>
+
+      <h1 class="html">
+        HTML & CSS foundations
+      </h1>
+
+      <p class="description">
+        These languages are the backbone of every website,
+        defining structure, content, and presentation.
+      </p>
+
+      <div class="author">
+
+        <img
+          src="./assets/images/image-avatar.webp"
+          alt="Greg Hooper"
+        >
+
+        <p>Greg Hooper</p>
+
+      </div>
+
+    </article>
+
+    <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">
+        Frontend Mentor
+      </a>
+
+      Coded by
+      <a href="#">Radolly</a>.
+    </footer>
+
+  </main>
+
+</body>
+</html>
