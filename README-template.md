@@ -32,9 +32,10 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: To be added after uploading to GitHub.
-- Live Site URL: To be added after deployment.
+## Links
 
+- Solution URL: https://github.com/radolly2020-rgb/blog-preview-card
+- Live Site URL: https://radolly2020-rgb.github.io/blog-preview-card/
 ## My Process
 
 ### Built With
